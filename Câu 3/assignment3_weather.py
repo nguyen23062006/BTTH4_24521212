@@ -8,13 +8,7 @@ HERE = Path(__file__).resolve().parent
 DATA_FILE = HERE/"weather_daily.csv"
 if not DATA_FILE.is_file():
     DATA_FILE = HERE.parent.parent/"data"/"weather_daily.csv"
-NUMERIC_COLUMNS = (
-    "temperature_2m_max",
-    "temperature_2m_min",
-    "temperature_2m_mean",
-    "sunshine_duration",
-    "wind_speed_10m_max",
-)
+NUMERIC_COLUMNS = ( "temperature_2m_max", "temperature_2m_min", "temperature_2m_mean", "sunshine_duration", "wind_speed_10m_max",)
 
 def load_weather(path: Path):
     with path.open(encoding="utf-8-sig", newline="") as file:
